@@ -1,0 +1,18 @@
+# Arquivos grandes e binários
+*.zip
+*.exe
+*.msi
+*.iso
+*.rar
+*.7z
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
